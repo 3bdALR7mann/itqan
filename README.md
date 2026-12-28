@@ -40,13 +40,13 @@ cd itqan
 
 **موقع Claude أو موقع ChatGPT:** جهّز الملف المضغوط بهذا الأمر من مجلد المشروع:
 
-</div>
+<div dir="ltr">
 
 ```sh
 cd skills && zip -r ../itqan.zip itqan
 ```
 
-<div dir="rtl">
+</div>
 
 ثم ارفع <code dir="ltr">itqan.zip</code>:
 
