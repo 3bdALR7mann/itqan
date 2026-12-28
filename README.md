@@ -50,8 +50,8 @@ cd skills && zip -r ../itqan.zip itqan
 
 ثم ارفع <code dir="ltr">itqan.zip</code>:
 
-- **Claude:** فعّل Code execution، وافتح Customize، ثم Skills، ثم علامة الزائد، ثم Create skill، ثم Upload a skill.
-- **ChatGPT:** افتح Plugins، ثم Skills، ثم Add، ثم Upload from your computer. لا يظهر هذا الخيار في كل الاشتراكات، والبديل هو Codex.
+- **في Claude:** فعّل Code execution، وافتح Customize، ثم Skills، ثم علامة الزائد، ثم Create skill، ثم Upload a skill.
+- **في ChatGPT:** افتح Plugins، ثم Skills، ثم Add، ثم Upload from your computer. لا يظهر هذا الخيار في كل الاشتراكات، والبديل هو Codex.
 
 </details>
 
@@ -112,8 +112,7 @@ return sum - discountPercent;
 - لا تقرأ كلمات السر أو المفاتيح ولا تنسخها إلا بموافقتك.
 - لا تحدّث نفسها من الإنترنت.
 
-> [!NOTE]
-> هذه تعليمات يتبعها الوكيل وليست قفلًا تقنيًا. أبقِ طلب الموافقات مفعّلًا في أداتك.
+> **ملاحظة:** هذه تعليمات يتبعها الوكيل وليست قفلًا تقنيًا. أبقِ طلب الموافقات مفعّلًا في أداتك.
 
 ## الملفات
 
@@ -127,6 +126,6 @@ return sum - discountPercent;
 
 ## الرخصة
 
-[MIT](LICENSE)
+المشروع مرخّص برخصة [MIT](LICENSE).
 
 </div>
