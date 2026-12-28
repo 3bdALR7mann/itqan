@@ -1,29 +1,23 @@
-# إتقان · itqan
+<p align="center"><img src="assets/banner.svg" alt="إتقان - itqan" width="100%"></p>
 
-مهارة لوكلاء البرمجة تنقل المهمة من الطلب إلى النشر، ولا تقول «تم» إلا بدليل من تشغيل حقيقي. تعمل على Claude وChatGPT (Codex) وGoogle Antigravity.
+<p align="center"><b>العربية</b> · <a href="README.en.md">English</a></p>
 
-*An Arabic-first agent skill that takes a coding task from request to release, with evidence at every step. Works in Claude, ChatGPT (Codex) and Google Antigravity. It replies in your language.*
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-e3b45c" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Claude_Code-0f2a26" alt="Claude Code">
+  <img src="https://img.shields.io/badge/ChatGPT_Codex-0f2a26" alt="ChatGPT Codex">
+  <img src="https://img.shields.io/badge/Antigravity-0f2a26" alt="Google Antigravity">
+</p>
 
-## ماذا تفعل؟
+<div dir="rtl">
 
-| المرحلة | ما يحدث |
-|---|---|
-| 1. البناء | يقرأ المشروع، ويسأل كل أسئلته مرة واحدة، ويشتغل في فرع منفصل |
-| 2. المعاينة | يشغّل التطبيق ببيانات تجريبية ويجرب كل جزء تغيّر |
-| 3. المراجعة | يفحص 8 محاور ويعطي حكمًا: ناجح، أو ناجح مع تحسينات، أو مرفوض |
-| 4. الإصلاح | يعرف سبب المشكلة قبل تعديلها، ثم يعيد الفحص |
-| 5. الدمج والنشر | لا يدمج إلا النسخة التي تمت مراجعتها، وبإذنك |
-
-المهام الصغيرة، مثل تغيير لون أو نص، تتم مباشرة بدون هذه المراحل.
-
-ولها طريقتان:
-
-- **منفّذ:** الوكيل يشتغل على مشروعك بنفسه.
-- **موجّه:** يكتب لك برومبت جاهزًا تنسخه لوكيل ثانٍ.
+مهارة لوكلاء البرمجة تنقل المهمة من الطلب إلى النشر، ولا تقول «تم» إلا بدليل من تشغيل حقيقي.
 
 ## التركيب
 
-### Claude Code وCodex وAntigravity
+لـ Claude Code وCodex وAntigravity، على ماك أو لينكس:
+
+</div>
 
 ```sh
 git clone https://github.com/3bdALR7mann/itqan.git
@@ -31,22 +25,35 @@ cd itqan
 ./install.sh
 ```
 
-ينسخ المهارة إلى `~/.claude/skills` لـ Claude Code، وإلى `~/.agents/skills` لـ Codex وAntigravity. افتح محادثة جديدة بعد التركيب.
+<div dir="rtl">
 
-لأداة واحدة: `./install.sh claude` أو `./install.sh agents`.
+افتح محادثة جديدة بعد التركيب.
 
-لمشروع واحد فقط، انسخ مجلد `skills/itqan` إلى `.claude/skills/` أو `.agents/skills/` داخل المشروع.
+<details>
+<summary>خيارات تركيب أخرى</summary>
 
-### موقع Claude وموقع ChatGPT
+<br>
 
-جهّز الملف المضغوط أولًا:
+**أداة واحدة:** <code dir="ltr">./install.sh claude</code> لـ Claude Code، أو <code dir="ltr">./install.sh agents</code> لـ Codex وAntigravity.
+
+**مشروع واحد:** انسخ مجلد <code dir="ltr">skills/itqan</code> إلى <code dir="ltr">.claude/skills/</code> أو <code dir="ltr">.agents/skills/</code> داخل المشروع.
+
+**موقع Claude أو موقع ChatGPT:** جهّز الملف المضغوط بهذا الأمر من مجلد المشروع:
+
+</div>
 
 ```sh
 cd skills && zip -r ../itqan.zip itqan
 ```
 
-- **Claude:** فعّل Code execution، ثم افتح Customize ← Skills ← ‎+‎ ← Create skill ← Upload a skill، وارفع `itqan.zip`.
-- **ChatGPT:** افتح Plugins ← Skills ← Add ← Upload from your computer. الرفع لا يظهر في كل الاشتراكات. إذا لم يظهر عندك، فاستخدم Codex بالطريقة الأولى.
+<div dir="rtl">
+
+ثم ارفع <code dir="ltr">itqan.zip</code>:
+
+- **Claude:** فعّل Code execution، وافتح Customize، ثم Skills، ثم علامة الزائد، ثم Create skill، ثم Upload a skill.
+- **ChatGPT:** افتح Plugins، ثم Skills، ثم Add، ثم Upload from your computer. لا يظهر هذا الخيار في كل الاشتراكات، والبديل هو Codex.
+
+</details>
 
 ## الاستخدام
 
@@ -54,40 +61,72 @@ cd skills && zip -r ../itqan.zip itqan
 
 | الأداة | الاستدعاء |
 |---|---|
-| Claude Code | `/itqan` |
-| Codex | `$itqan` |
-| Antigravity | `/itqan` |
+| Claude Code | <code dir="ltr">/itqan</code> |
+| Codex | <code dir="ltr">$itqan</code> |
+| Antigravity | <code dir="ltr">/itqan</code> |
 
 أمثلة:
 
 - «ابنِ صفحة تسجيل دخول برقم الجوال»
-- «اكتب لي برومبت لـ Codex يضيف الوضع الداكن»
 - «راجع هذه الشاشة، شكلها صح؟»
+- «اكتب لي برومبت لـ Codex يضيف الوضع الداكن»
 - «هذا تقرير الوكيل، ما الخطوة التالية؟»
+
+## كيف تعمل؟
+
+| المرحلة | ما يحدث |
+|---|---|
+| **1. البناء** | يقرأ المشروع، ويسأل كل أسئلته مرة واحدة، ويشتغل في فرع منفصل |
+| **2. المعاينة** | يشغّل التطبيق ببيانات تجريبية، ويجرب كل جزء تغيّر |
+| **3. المراجعة** | يفحص 8 محاور ويحكم: ناجح، أو ناجح مع تحسينات، أو مرفوض |
+| **4. الإصلاح** | يعرف سبب المشكلة قبل تعديلها، ثم يعيد الفحص |
+| **5. الدمج والنشر** | لا يدمج إلا النسخة التي تمت مراجعتها، وبإذنك |
+
+المهام الصغيرة، مثل تغيير لون أو نص، تتم مباشرة بدون هذه المراحل.
+
+إذا طلبت برومبت بدل التنفيذ، تكتب لك المهارة برومبت جاهزًا للنسخ إلى وكيل آخر.
+
+## مثال
+
+طلبنا مراجعة دالة تحسب إجمالي سلة. كل اختباراتها ناجحة، لكنها تطرح نسبة الخصم كمبلغ ثابت:
+
+</div>
+
+```js
+return sum - discountPercent;
+```
+
+<div dir="rtl">
+
+هذا مختصر من رد Claude Code:
+
+> **الحكم: مرفوض**
+>
+> الدالة تطرح نسبة الخصم كمبلغ ثابت بدل نسبة مئوية، والاختبار الناجح لا يثبت شيئًا عن الحساب.
+
+وصل Codex وAntigravity إلى الحكم نفسه في التجربة نفسها.
 
 ## الأمان
 
-- لا تدمج ولا ترفع ولا تنشر ولا تحذف شغلك إلا بإذن صريح.
-- لا تقرأ كلمات السر أو المفاتيح ولا تنسخها.
-- لا تحدّث نفسها من الإنترنت. التحديث يكون عندما تشغّله أنت.
+- تطلب إذنك قبل الدمج أو الرفع أو النشر أو حذف شغلك.
+- لا تقرأ كلمات السر أو المفاتيح ولا تنسخها إلا بموافقتك.
+- لا تحدّث نفسها من الإنترنت.
 
-هذه تعليمات يتبعها الوكيل وليست قفلًا تقنيًا، فأبقِ صلاحيات الموافقة مفعّلة في أداتك.
+> [!NOTE]
+> هذه تعليمات يتبعها الوكيل وليست قفلًا تقنيًا. أبقِ طلب الموافقات مفعّلًا في أداتك.
 
 ## الملفات
 
-```
-skills/itqan/
-├── SKILL.md                 المراحل والقواعد
-└── references/
-    ├── prompts.md           قوالب البرومبت وبطاقة التسليم
-    └── review.md            محاور المراجعة وشكل التقرير
-install.sh                   التركيب
-```
+| الملف | المحتوى |
+|---|---|
+| [SKILL.md](skills/itqan/SKILL.md) | المراحل والقواعد |
+| [prompts.md](skills/itqan/references/prompts.md) | قوالب البرومبت وبطاقة نقل العمل بين المحادثات |
+| [review.md](skills/itqan/references/review.md) | محاور المراجعة وشكل التقرير |
 
-## الفكرة
-
-مستوحاة من أسلوب العمل في مستند The Canonical Cadence. النص هنا مكتوب من جديد، ومبسّط ليناسب أي مشروع.
+تعليمات المهارة مكتوبة بالعربية، وترد بلغة المستخدم.
 
 ## الرخصة
 
 [MIT](LICENSE)
+
+</div>
